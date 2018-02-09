@@ -1,1 +1,1 @@
-Welcome to the assign-me wiki!
+[AssignMe Wiki](https://github.com/biggomega/AssignMe/wiki/AssignMe-Wiki)
