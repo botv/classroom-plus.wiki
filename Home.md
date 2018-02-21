@@ -1,1 +1,1 @@
-[AssignMe Wiki](https://github.com/biggomega/AssignMe/wiki/AssignMe-Wiki)
+[Classroom Plus](https://github.com/biggomega/classroom-plus/wiki/Classroom-Plus-Wiki)
